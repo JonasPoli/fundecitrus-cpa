@@ -3,7 +3,7 @@
 {% block meta_description %}{{ app.request.locale == 'en' ? 'Fellowship opportunities, selection processes and academic vacancies at CPA Citros.' : 'Oportunidades de bolsas, processos seletivos e vagas acadêmicas abertas no CPA Citros.' }}{% endblock %}
 {% block body %}
 <section class="bg-theme-gradient text-white border-0 text-white pt-16 pb-28 sm:pt-24 sm:pb-40 lg:pt-32 lg:pb-48 relative overflow-hidden isolate border-b-8 border-secondary">
-    <img src="{{ asset('images/vagas_banner.png') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0">
+    <img src="{{ asset('images/oportunidades.jpg') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0">
     <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-primary rounded-full blur-[128px] opacity-20 pointer-events-none z-0"></div>
     <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div class="max-w-3xl">
@@ -35,7 +35,7 @@
                         {% if vaga.image and vaga.image.imageName %}
                             <img src="{{ asset('uploads/' ~ vaga.image.imageName) }}" alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out {% if not estaAberta %}blur-sm{% endif %}">
                         {% else %}
-                            <img src="{{ asset('images/vagas_banner.png') }}" alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out {% if not estaAberta %}blur-sm{% endif %}">
+                            <img src="{{ asset('images/oportunidades.jpg') }}" alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700 ease-out {% if not estaAberta %}blur-sm{% endif %}">
                         {% endif %}
                         
                         <!-- Status Badge Moderno -->

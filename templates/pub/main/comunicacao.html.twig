@@ -3,7 +3,7 @@
 {% block meta_description %}{{ app.request.locale == 'en' ? 'Official news feed, press releases, video and podcast gallery of CPA Citros.' : 'Feed de notícias, comunicados à imprensa e acervo de vídeos e podcasts do CPA Citros.' }}{% endblock %}
 {% block body %}
 <section class="bg-theme-gradient text-white border-0 text-white pt-16 pb-28 sm:pt-24 sm:pb-40 lg:pt-32 lg:pb-48 relative overflow-hidden isolate border-b-8 border-secondary">
-    <img src="{{ asset('images/comunicacao_studio.png') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0">
+    <img src="{{ asset('images/comunicacao.jpg') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0">
     <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-primary rounded-full blur-[128px] opacity-20 pointer-events-none z-0"></div>
     <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div class="max-w-3xl">
@@ -134,7 +134,7 @@
                 </h2>
                 {% if medias is empty %}
                     <div class="relative bg-theme-gradient text-white border-0 rounded-3xl lg:rounded-[2.5rem] p-12 text-center text-white aspect-[4/3] flex flex-col items-center justify-center shadow-2xl ring-1 ring-slate-900/10 overflow-hidden group">
-                        <img src="{{ asset('images/comunicacao_studio.png') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay group-hover:scale-105 transition-transform duration-700">
+                        <img src="{{ asset('images/comunicacao.jpg') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent"></div>
                         
                         <div class="relative z-10">

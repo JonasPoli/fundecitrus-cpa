@@ -3,7 +3,7 @@
 {% block meta_description %}{{ app.request.locale == 'en' ? 'Agenda of scientific events, workshops and academic library of CPA Citros.' : 'Calendário de eventos científicos, workshops e acervo acadêmico do CPA Citros.' }}{% endblock %}
 {% block body %}
 <section class="bg-theme-gradient text-white border-0 text-white pt-16 pb-28 sm:pt-24 sm:pb-40 lg:pt-32 lg:pb-48 relative overflow-hidden isolate border-b-8 border-secondary">
-    <img src="{{ asset('images/workshop_biologico_banner.png') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0">
+    <img src="{{ asset('images/eventos.jpg') }}" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0">
     <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-primary rounded-full blur-[128px] opacity-20 pointer-events-none z-0"></div>
     <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div class="max-w-3xl">
@@ -35,7 +35,7 @@
                         {% if evento.image and evento.image.imageName %}
                             <img src="{{ asset('uploads/' ~ evento.image.imageName) }}" alt="Poster do Evento" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-in-out mix-blend-multiply opacity-90">
                         {% else %}
-                            <img src="{{ asset('images/workshop_biologico_banner.png') }}" alt="Poster do Evento" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-in-out mix-blend-multiply opacity-90">
+                            <img src="{{ asset('images/eventos.jpg') }}" alt="Poster do Evento" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-in-out mix-blend-multiply opacity-90">
                         {% endif %}
                         <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-slate-900/60 to-transparent mix-blend-multiply"></div>
                     </div>
