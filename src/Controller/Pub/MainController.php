@@ -136,7 +136,7 @@ class MainController extends AbstractController
     {
         return $this->render('pub/main/oportunidades.html.twig', [
             'partners' => $partnerRepo->findBy([], ['position' => 'ASC']),
-            'vagas' => $jobRepo->findAll(),
+            'vagas' => $jobRepo->findAllOrderedByOpenStatus(),
         ]);
     }
 
