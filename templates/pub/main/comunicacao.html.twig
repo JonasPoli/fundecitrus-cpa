@@ -89,6 +89,46 @@
     </div>
 </section>
 
+{% set materiais = [
+    {
+        pt: 'Folder informativo CPA Citros',
+        en: 'CPA Citros Informational Brochure',
+        url: '/materiais/Folder Informativo CPA Citros.pdf',
+    },
+] %}
+<section id="materiais" class="scroll-mt-20 py-16 sm:py-20 lg:py-24 bg-slate-100/50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="mb-10">
+            <h2 class="text-3xl font-bold text-slate-900 tracking-tight">
+                {{ app.request.locale == 'en' ? 'Materials' : 'Materiais' }}
+            </h2>
+            
+        </div>
+
+        <ul class="space-y-4">
+            {% for item in materiais %}
+                <li class="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white rounded-2xl p-5 sm:px-6 ring-1 ring-slate-900/5 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-4 min-w-0">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 ring-1 ring-red-600/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-regular fa-file-pdf text-xl" aria-hidden="true"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <h3 class="text-lg font-bold text-slate-900 group-hover:text-primary transition-colors">
+                                {{ app.request.locale == 'en' ? item.en : item.pt }}
+                            </h3>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">PDF</span>
+                        </div>
+                    </div>
+                    <a href="{{ item.url }}" target="_blank" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary hover:bg-primary-dark text-white text-sm font-semibold transition-colors shadow-sm flex-shrink-0">
+                        <i class="fa-solid fa-download" aria-hidden="true"></i>
+                        {{ app.request.locale == 'en' ? 'Download PDF' : 'Baixar PDF' }}
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+
 <!-- Split Na Midia e Media Central -->
 <section class="py-16 sm:py-24 lg:py-32 bg-white border-t border-slate-200 relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
